@@ -22,3 +22,5 @@ if [ -x /usr/bin/dircolors ]; then
   alias fgrep='fgrep --color=auto'
   alias egrep='egrep --color=auto'
 fi
+
+alias wget="wget --hsts-file=$XDG_DATA_HOME/wget-hsts"
