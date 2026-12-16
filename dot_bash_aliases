@@ -1,5 +1,4 @@
 alias hist='history -w && cat ~/.bash_history'
-alias bw='flatpak run --command=bw com.bitwarden.desktop'
 alias rm='rm -i'
 alias mv='mv -i'
 alias cp='cp -i'
@@ -24,3 +23,6 @@ if [ -x /usr/bin/dircolors ]; then
 fi
 
 alias wget="wget --hsts-file=$XDG_DATA_HOME/wget-hsts"
+
+alias bw='flatpak run --command=bw com.bitwarden.desktop'
+alias chromium='flatpak run --command=chromium org.chromium.Chromium'
